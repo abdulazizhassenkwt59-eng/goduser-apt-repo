@@ -56,10 +56,10 @@ Section: admin
 Priority: optional
 Description: GodUser (gu/gudo) v3.1.0 Sovereign & Offline Freedom Suite
 Filename: pool/linux/goduser_3.1.0_arm64.gupkg
-Size: 14980
-MD5sum: 9e1f981488b1c2c146af4bad445a3cfe
-SHA1: a6b22107398f3e719b1b7aa7c2f1e52a38e8f524
-SHA256: 1bc54a0bebfb485b17db85e1af293ab2e1448afa66bafe0cc5a6f888c542c0de
+Size: 15040
+MD5sum: 819d3cbbc3f31a0d54b670c429706a3a
+SHA1: 0792436b6951f740833f938b9fd6aa943447661c
+SHA256: 61e17ffaa047896995a925d0c0bacacb62296dd490f7dd930a8a7ac21874e5e6
 
 Package: gubin
 Version: 2.0.1
