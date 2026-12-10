@@ -4,7 +4,7 @@ Architecture: aarch64
 Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
 Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
 X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
-X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
 Depends: bash, proot-distro, coreutils, primes, gubin (>= 2.0.1)
 Section: admin
 Priority: optional
@@ -12,10 +12,10 @@ Description: GodUser (gu/gudo) 3-Tier Rootless Linux & Android OS Environment
  Unified Debian Trixie workspace, Alpine musl strict fortress, Android OS
  dual-ABI replica, /run/gu-android IPC bridge, and gudoers v2.0 policy engine.
 Filename: pool/termux/goduser_2.0.1_aarch64.gupkg
-Size: 17580
-MD5sum: a2f11740529b5ecb95abfeccd7a928bc
-SHA1: dbc24579dc65d03c3788c647cb615fd2481a1767
-SHA256: 75090e4ecb7ee28d6ffe59c9260526c677bfc9881361b013c9396fb1d0622b7f
+Size: 17604
+MD5sum: b1c23b65b705c35fe04b37b79b5c80a2
+SHA1: 95215861f57289275e9de1e17bf80106b7639754
+SHA256: 36694f3486e2faa495103378d2a243dfc4b471b6547b36e37369c2e40d32fe0c
 
 Package: gubin
 Version: 2.0.1
@@ -23,7 +23,7 @@ Architecture: aarch64
 Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
 Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
 X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
-X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
 Depends: bash, proot-distro, coreutils
 Replaces: goduser (<= 2.0.1)
 Section: admin
@@ -31,8 +31,8 @@ Priority: optional
 Description: GodUser Core Execution Binaries (gubin) for Termux
  Core execution backend for GodUser (gu/gudo) multi-tier environment.
 Filename: pool/termux/gubin_2.0.1_aarch64.gupkg
-Size: 1196
-MD5sum: 7d5e3b5a11c7fe266faf227a26214119
-SHA1: fca58ee508c178f681a8fed39220c75dc8597d13
-SHA256: f91dc1bd380b589b23266fdfb13a70d619158990454e7e97d06ddd9741c1c9c3
+Size: 1204
+MD5sum: 257b04cf9360f97bc5ecabc195963191
+SHA1: 950c8cceda3e02b0a6acc25af71578ca7759b02f
+SHA256: ede1a2a137efbeff538a568e2fb3b31cd97a6688a545a88c760f3c5fbea0524e
 
