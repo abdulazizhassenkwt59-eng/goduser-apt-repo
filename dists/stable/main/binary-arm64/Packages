@@ -9,10 +9,13 @@ Recommends: primes | gcc
 Breaks: goduser (<< 2.0.1)
 Replaces: goduser (<< 2.0.1)
 Filename: pool/linux/goduser_2.0.1_arm64.deb
-Size: 13492
-MD5sum: 63cc8dce9309818ea280ac627336ba82
-SHA1: 59ce859267e41ae10b73577be0a56bf362865e3a
-SHA256: 7c88451a2a83333cd5d5027a94f9975951ea08b2b98e336a2783942062756bfe
-SHA512: 1e336a90fe4bfbf9d1552b4305294ba47a0ec53915f1636b39310890a1fe1413f47fd08d1b1e5d9ffc4a659c8418e7951326542bc65d2aa0654315548ec96704
+Size: 13764
+MD5sum: 3b606a19be29851584812741ae862849
+SHA1: 3029fb2cefacf335c7fb20f7bbbe3c912ec58556
+SHA256: 84af4306087790641e64c45cab76ce653a1e95546c1ccb4964cbb4b37929091f
+SHA512: 0bfd60d1b2317581feabc5f3fdad298289298b175bcd4126ca5b75ce4fa160a9d3a84e1ef560ceb1e8d04a661d47a1aa54ec6ff83ea0139ed558a1671d1e1c37
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
 Description: GodUser (gu/gudo) 2.0.1 Privilege & Policy Engine for Linux
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
 
