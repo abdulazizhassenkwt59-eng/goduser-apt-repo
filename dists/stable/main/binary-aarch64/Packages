@@ -69,10 +69,10 @@ Section: admin
 Priority: optional
 Description: GodUser (gu/gudo) v3.2.0 Dev Mode & Android OS Freedom Suite
 Filename: pool/termux/goduser_3.2.0_aarch64.gupkg
-Size: 17920
-MD5sum: 5b07413bf5f8b7ff916aa5dc68cfa455
-SHA1: 3d344157bd751507351933326405a978dea6c111
-SHA256: 02fc4c9e3acfbb2d02cd1e9700a61666968aa01d0fefe089f1189ba92b3ad46e
+Size: 17916
+MD5sum: 018f63722e9193ed53f646cbc013d16b
+SHA1: adfc2cfaaca2ba70063ed22e5baaba69c5597890
+SHA256: f1ba9ac9baa0740669f7a7eb01e65eb2c79286af7a1a59872eeb94c6ff021eb2
 
 Package: gubin
 Version: 2.0.1
