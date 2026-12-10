@@ -1,0 +1,32 @@
+Origin: GodUser APT Repository
+Label: GodUser
+Suite: stable
+Codename: stable
+Architectures: aarch64 arm64
+Components: main
+Description: GodUser (gu/gudo) 2.0.1 for Termux and Debian/Ubuntu Linux
+Date: Thu, 10 Dec 2026 11:34:27 +0000
+MD5Sum:
+ 3e09d6c28e772832564d921f98333fc9              233 Release
+ 5060f1ef1540b00626c4774254248709              794 main/binary-aarch64/Packages
+ 1dbf114d9ce8e99f1fa908e8dcc7b3d2              592 main/binary-aarch64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
+ 7874c6a49ca0e6775529dbbe9838b0e5               29 main/binary-arm64/Packages.gz
+SHA1:
+ 4ad924e3c2b7e459da0f935d021b921958acdd48              233 Release
+ 4ccbf5845aa3686a7829da7df7ad18361f673206              794 main/binary-aarch64/Packages
+ ab267ee526d1e80dc7d4f27d4b2f0acd4e009bd8              592 main/binary-aarch64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
+ 6d095af4891d457b7ef34100c7b8af9fbc78c450               29 main/binary-arm64/Packages.gz
+SHA256:
+ db3bb8753efb40ea23bee0b3d5ebacd0685db5faa4edd7d93bf10da5e0365c59              233 Release
+ 97fe1663b057f9635496cb463f5c53b9b1fffa752e6c145d0f5e72016d2a43be              794 main/binary-aarch64/Packages
+ 47f95cccefd78285329baf9eb6759620ea0f54ea20e8b99d57800e62e19bf2f7              592 main/binary-aarch64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
+ 44b0afc57796a4914412ccbf3a4f64f0c01070074ff8630da7d71f80936be29f               29 main/binary-arm64/Packages.gz
+SHA512:
+ 70dcfbb04ebb2f22a987b52f82c2b743505b9134c8f14ec5a83fdf7d08748151c4adc038d31e7a0054f0ac5c1e1c2d1c5f40a2c1967dda9b6624e99383af1d20              233 Release
+ 8365f8e329d4e409d395af0443e35016a0ef789200ec38029a94e15aac84520df883eb5fc8f3200c45f4944cd65ce5be85614d03c788fb12863fc69a5249bffb              794 main/binary-aarch64/Packages
+ 7329bab60376b783df471f302f87c4f41679106a3d1981fb8f5c85d2dca8394957b342e9dba8355f21ee93f660ae85ed6e068b5c1dc074192fa5c46b2de158b6              592 main/binary-aarch64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
+ e938e488e800a8555e0a3aa04efd5c64df27c1acdd470b0cb627b774926d1f40e059590de1bcff826644e82f35e38f2ee4564e1cbd069809decf4d7b81114acd               29 main/binary-arm64/Packages.gz

@@ -1,0 +1,17 @@
+Package: goduser
+Architecture: aarch64
+Version: 2.0.1
+Priority: optional
+Section: admin
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Depends: bash, proot-distro, coreutils, primes
+Filename: pool/termux/goduser_2.0.1_aarch64.deb
+Size: 17864
+MD5sum: 7db27837252e56a4aabad8100d8e2750
+SHA1: 0c604b2be59d1c6c21c21af8ad6706ee60f0cea3
+SHA256: f8d8a13851b4365cb209ab05a8cc0865ce82304406ebc78217a5ad43af6b5054
+SHA512: 17bc4e54818d2f4c34e841389e5f3943fb969f9d55a48bf083869b432c562a5d58f2e970225901bac35870c102f5755f7a64779ab8aa25c5ee7eeb25a2032111
+Description: GodUser (gu/gudo) 3-Tier Rootless Linux & Android OS Environment
+ Unified Debian Trixie workspace, Alpine musl strict fortress, Android OS
+ dual-ABI replica, /run/gu-android IPC bridge, and gudoers v2.0 policy engine.
+
