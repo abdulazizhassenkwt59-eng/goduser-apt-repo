@@ -50,10 +50,10 @@ Priority: optional
 Description: GodUser (gu/gudo) v3.1.0 Sovereign & Offline Freedom Suite
  Includes offline mode, local .gupkg cache, gupkg CLI, and gu-termux bridge.
 Filename: pool/termux/goduser_3.1.0_aarch64.gupkg
-Size: 17896
-MD5sum: 84e5bdbdef6580385b9b521bdfc7a8bc
-SHA1: 04e53b3ba3b392b9e1a10f499eda0f59dacf34d4
-SHA256: ac62f80f7b5cc33a651089dceff35f083b495ca79be33d16dba6ef96de3cb2a8
+Size: 17904
+MD5sum: 7eeeb8091e69a3e705d7790de312ac65
+SHA1: 5111f5d714348659491914d5ac5c1da066ce38b7
+SHA256: 3838975df567537e983113675765f55914a832b5affa8c923bf5dcc1f423250a
 
 Package: gubin
 Version: 2.0.1
@@ -105,8 +105,8 @@ Section: admin
 Priority: optional
 Description: GodUser Core Execution Binaries & Termux Bridge Daemon (gubin) v3.1.0
 Filename: pool/termux/gubin_3.1.0_aarch64.gupkg
-Size: 2008
-MD5sum: 9b581c6e6edf7274d9732014a940a5a1
-SHA1: 50956392e259c3eee4ce3f4bd43c337a9041da4c
-SHA256: f4e62182480d87bcd76ff07ac18277d7b2cce21fc3d40af3ad5f742b602ad2be
+Size: 2016
+MD5sum: f01d8610c5060af2ce43b1cc9d39b859
+SHA1: 7eb78474268d85eff810f27e82741257da78b639
+SHA256: c572f3d6efc3c5f761302f31e07e5eeabd8a8a9c6d77197a4be78883d1390299
 

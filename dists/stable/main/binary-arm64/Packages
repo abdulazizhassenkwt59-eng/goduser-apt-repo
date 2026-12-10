@@ -48,18 +48,18 @@ Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
 Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
 X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
 X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
-Depends: libc6, bash, python3, curl, gubin (>= 3.1.0)
-Recommends: primes | gcc
+Depends: libc6, bash, gubin (>= 3.1.0)
+Recommends: primes | gcc, python3, curl
 Replaces: goduser (<< 3.1.0)
 Breaks: goduser (<< 3.1.0)
 Section: admin
 Priority: optional
 Description: GodUser (gu/gudo) v3.1.0 Sovereign & Offline Freedom Suite
 Filename: pool/linux/goduser_3.1.0_arm64.gupkg
-Size: 14900
-MD5sum: 6fb6f41c3d2d827f1e81b6048f298e44
-SHA1: 835ade18f43216991bdeab401d9044a832f6be2d
-SHA256: 401c67307bc5e44f57601f340de3c96d45378e409c5832e4adf87d35e85a3c5a
+Size: 14980
+MD5sum: 9e1f981488b1c2c146af4bad445a3cfe
+SHA1: a6b22107398f3e719b1b7aa7c2f1e52a38e8f524
+SHA256: 1bc54a0bebfb485b17db85e1af293ab2e1448afa66bafe0cc5a6f888c542c0de
 
 Package: gubin
 Version: 2.0.1
