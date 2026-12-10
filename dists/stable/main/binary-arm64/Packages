@@ -19,6 +19,28 @@ MD5sum: 40d6a6c0594b9cea4f2b2e30c878fd94
 SHA1: e775207e502df44bed0a90087fcb8cd2da98542b
 SHA256: a453674ba14501ff0e18f8791f87679d28b45cd1fe569b81fcc6962cc7bcd7e7
 
+Package: goduser
+Version: 3.0.0
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6, bash, python3, curl, gubin (>= 3.0.0)
+Recommends: primes | gcc
+Replaces: goduser (<< 3.0.0)
+Breaks: goduser (<< 3.0.0)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) v3.0.0 Sovereign Android & Linux Freedom Suite
+ Includes gu-termux bridge + switch, gupkg CLI, gu-net DoH/sovereign HTTP
+ hosting, gu-freedom mode controller, and ~/.gurc user customization.
+Filename: pool/linux/goduser_3.0.0_arm64.gupkg
+Size: 15020
+MD5sum: 8ff34764db45fa93a4bd9cdafe36dc93
+SHA1: 7d845a7c07191e8545c0e5869572f7215b70f3ab
+SHA256: ebf9d1831d6b6d9fe88bcf8169f70f479d9db885d5afddc98afbc7e73bf2e5a5
+
 Package: gubin
 Version: 2.0.1
 Architecture: arm64
@@ -37,4 +59,23 @@ Size: 4852
 MD5sum: 9e16720d2c9a8e02bb411703636b8247
 SHA1: 46d3ac69391b4ccd19dc8d63ed5596206e711c7b
 SHA256: e784a6158e5caafc49fd731c97963233038f1ffaa0ea76d16524d4b4259dacce
+
+Package: gubin
+Version: 3.0.0
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6
+Replaces: goduser (<= 2.0.1), gubin (<< 3.0.0)
+Section: admin
+Priority: optional
+Description: GodUser Core ELF Binary Engine (gubin) v3.0.0
+ Compiled privilege, green-tilde prompt, and hook execution engine.
+Filename: pool/linux/gubin_3.0.0_arm64.gupkg
+Size: 4876
+MD5sum: 45137b03c2d4d253885ab05430c38c79
+SHA1: 545d2882007bfb2014c6c0b9db01690e9ea6b4a8
+SHA256: c42a589dafe46243c37a1317ddfab737fcc07612c379abbfc62822c7de84b190
 
