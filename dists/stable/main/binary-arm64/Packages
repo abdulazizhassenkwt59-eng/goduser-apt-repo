@@ -1,0 +1,18 @@
+Package: goduser
+Architecture: arm64
+Version: 2.0.1
+Priority: optional
+Section: admin
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Depends: libc6, bash
+Recommends: primes | gcc
+Breaks: goduser (<< 2.0.1)
+Replaces: goduser (<< 2.0.1)
+Filename: pool/linux/goduser_2.0.1_arm64.deb
+Size: 13492
+MD5sum: 63cc8dce9309818ea280ac627336ba82
+SHA1: 59ce859267e41ae10b73577be0a56bf362865e3a
+SHA256: 7c88451a2a83333cd5d5027a94f9975951ea08b2b98e336a2783942062756bfe
+SHA512: 1e336a90fe4bfbf9d1552b4305294ba47a0ec53915f1636b39310890a1fe1413f47fd08d1b1e5d9ffc4a659c8418e7951326542bc65d2aa0654315548ec96704
+Description: GodUser (gu/gudo) 2.0.1 Privilege & Policy Engine for Linux
+
