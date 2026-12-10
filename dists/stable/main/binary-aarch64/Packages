@@ -35,6 +35,26 @@ MD5sum: c6037080920ae37c38d54e2387a409a1
 SHA1: 7a899706080f94101d0c97332976d9e63d94af96
 SHA256: 446cd7ddc4007ae2efaa210ca334191e301279422bbd95742bd5522fa54de2cc
 
+Package: goduser
+Version: 3.1.0
+Architecture: aarch64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: bash, proot-distro, coreutils, gubin (>= 3.1.0)
+Recommends: primes
+Replaces: goduser (<< 3.1.0)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) v3.1.0 Sovereign & Offline Freedom Suite
+ Includes offline mode, local .gupkg cache, gupkg CLI, and gu-termux bridge.
+Filename: pool/termux/goduser_3.1.0_aarch64.gupkg
+Size: 17896
+MD5sum: 84e5bdbdef6580385b9b521bdfc7a8bc
+SHA1: 04e53b3ba3b392b9e1a10f499eda0f59dacf34d4
+SHA256: ac62f80f7b5cc33a651089dceff35f083b495ca79be33d16dba6ef96de3cb2a8
+
 Package: gubin
 Version: 2.0.1
 Architecture: aarch64
@@ -71,4 +91,22 @@ Size: 2000
 MD5sum: 852ea8a022c19a012a97cad90c2f9ef1
 SHA1: 79ff55aa83bb3ac67e30ceacf1762f9cb55eda97
 SHA256: 551a06b7ac1686889ba334c6a5812df2f3574a826571223ce709d6d3c9477469
+
+Package: gubin
+Version: 3.1.0
+Architecture: aarch64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: bash, proot-distro, coreutils
+Replaces: goduser (<= 3.1.0), gubin (<< 3.1.0)
+Section: admin
+Priority: optional
+Description: GodUser Core Execution Binaries & Termux Bridge Daemon (gubin) v3.1.0
+Filename: pool/termux/gubin_3.1.0_aarch64.gupkg
+Size: 1980
+MD5sum: 5ea6a8bd33e5560a98e155a181f78635
+SHA1: faf9c83020baf0381fd99ec6650e6651afe66ef4
+SHA256: 95591e3ffb39c7e5fa297db9f15f15daf71b62d7634205f1178e203aa773ed09
 
