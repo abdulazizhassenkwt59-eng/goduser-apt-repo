@@ -55,6 +55,25 @@ MD5sum: 7eeeb8091e69a3e705d7790de312ac65
 SHA1: 5111f5d714348659491914d5ac5c1da066ce38b7
 SHA256: 3838975df567537e983113675765f55914a832b5affa8c923bf5dcc1f423250a
 
+Package: goduser
+Version: 3.2.0
+Architecture: aarch64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: bash, proot-distro, coreutils, gubin (>= 3.2.0)
+Recommends: primes
+Replaces: goduser (<< 3.2.0)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) v3.2.0 Dev Mode & Android OS Freedom Suite
+Filename: pool/termux/goduser_3.2.0_aarch64.gupkg
+Size: 17920
+MD5sum: 5b07413bf5f8b7ff916aa5dc68cfa455
+SHA1: 3d344157bd751507351933326405a978dea6c111
+SHA256: 02fc4c9e3acfbb2d02cd1e9700a61666968aa01d0fefe089f1189ba92b3ad46e
+
 Package: gubin
 Version: 2.0.1
 Architecture: aarch64
@@ -109,4 +128,22 @@ Size: 2012
 MD5sum: 3334b15f4644f92843b7a5ad63b9de32
 SHA1: 3ae0d177dd745d85547e5757552bf1a00f6b19ff
 SHA256: 6c7b9dd3af779ff7952860c95f9a26ddc32a57a70efa688725e2b3356bc9aa50
+
+Package: gubin
+Version: 3.2.0
+Architecture: aarch64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: bash, proot-distro, coreutils
+Replaces: goduser (<= 3.2.0), gubin (<< 3.2.0)
+Section: admin
+Priority: optional
+Description: GodUser Core Execution Binaries & Termux Bridge Daemon (gubin) v3.2.0
+Filename: pool/termux/gubin_3.2.0_aarch64.gupkg
+Size: 2012
+MD5sum: da96b4e24cedc8a91b431f8a89d6ba3b
+SHA1: 4330b2694785110878da5cfaf746f9a665ff3a18
+SHA256: 344ba53bdab577078ba7eb901d674a299c8788777bb551c00945c0ae1e5caea7
 

@@ -61,6 +61,28 @@ MD5sum: 819d3cbbc3f31a0d54b670c429706a3a
 SHA1: 0792436b6951f740833f938b9fd6aa943447661c
 SHA256: 61e17ffaa047896995a925d0c0bacacb62296dd490f7dd930a8a7ac21874e5e6
 
+Package: goduser
+Version: 3.2.0
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6, bash, gubin (>= 3.2.0)
+Recommends: primes | gcc, python3, curl
+Replaces: goduser (<< 3.2.0)
+Breaks: goduser (<< 3.2.0)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) v3.2.0 Dev Mode & Android OS Freedom Suite
+ Includes Navy Blue/Light Grey Dev Mode (gu-dev), expanded lifecycle hooks,
+ direct Android OS bridge (gu-android), offline mode, and gupkg CLI.
+Filename: pool/linux/goduser_3.2.0_arm64.gupkg
+Size: 16720
+MD5sum: 71e063426ef2d32b36af2f4afba20c4c
+SHA1: a593d63e3f04d8a5ba88a973b7d98281cae25b77
+SHA256: 09f42ea9af5752f40d7bc7bc6f4837ab2584965260a03a71eb4cdfa31444f06f
+
 Package: gubin
 Version: 2.0.1
 Architecture: arm64
@@ -116,4 +138,22 @@ Size: 4828
 MD5sum: 4954c091c8e8f059c1e92ff879374907
 SHA1: cebc4f9ba649e957bc31584f528af9b9cb320525
 SHA256: d98278d883db5f3304818add48e9fd3c67f95542a2325c0bd0754a57c15aba96
+
+Package: gubin
+Version: 3.2.0
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6
+Replaces: goduser (<= 3.2.0), gubin (<< 3.2.0)
+Section: admin
+Priority: optional
+Description: GodUser Core ELF Binary Engine (gubin) v3.2.0
+Filename: pool/linux/gubin_3.2.0_arm64.gupkg
+Size: 4824
+MD5sum: edf314a820effcbcff994bf2feecc060
+SHA1: e95a8a0a691096f36eaec9b30256dcc6e7cc73f1
+SHA256: 9a6dd0d6771f85b32e4216fc5dd3a8f00370bcfb8577221c3b38ff5ffcf68a72
 
