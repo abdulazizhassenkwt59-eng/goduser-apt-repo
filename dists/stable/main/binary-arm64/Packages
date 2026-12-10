@@ -1,0 +1,40 @@
+Package: goduser
+Version: 2.0.1
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6, bash, gubin (>= 2.0.1)
+Recommends: primes | gcc
+Replaces: goduser (<< 2.0.1)
+Breaks: goduser (<< 2.0.1)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) 2.0.1 Privilege & Policy Engine for Linux
+ Includes user-customizable ~/.gurc and /etc/goduser/user.conf support.
+Filename: pool/linux/goduser_2.0.1_arm64.gupkg
+Size: 12064
+MD5sum: 0dc5061611cfee131a21bf9c1117add4
+SHA1: 3ca9b82e27e4fd7147d3997bf63fc71563abef09
+SHA256: f0e9056349cb054ce8a3660275d605268bdc4eced6c26ddc2fb5f7cdcb716686
+
+Package: gubin
+Version: 2.0.1
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6
+Replaces: goduser (<< 2.0.1)
+Section: admin
+Priority: optional
+Description: GodUser Core ELF Binary Engine (gu.bin)
+ Compiled privilege and hook execution binary for GodUser (gu/gudo).
+Filename: pool/linux/gubin_2.0.1_arm64.gupkg
+Size: 4856
+MD5sum: 76ed473d026cbd875a781ff05f43e676
+SHA1: 4d3144660a1303f92a3b7090fd33d1eee7ecca51
+SHA256: 8826ffe3c1e74ab98b0360348df3b46b42456812262d784a05964ecbecaf24d5
+

@@ -1,0 +1,38 @@
+Package: goduser
+Version: 2.0.1
+Architecture: aarch64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: bash, proot-distro, coreutils, primes, gubin (>= 2.0.1)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) 3-Tier Rootless Linux & Android OS Environment
+ Unified Debian Trixie workspace, Alpine musl strict fortress, Android OS
+ dual-ABI replica, /run/gu-android IPC bridge, and gudoers v2.0 policy engine.
+Filename: pool/termux/goduser_2.0.1_aarch64.gupkg
+Size: 17580
+MD5sum: a2f11740529b5ecb95abfeccd7a928bc
+SHA1: dbc24579dc65d03c3788c647cb615fd2481a1767
+SHA256: 75090e4ecb7ee28d6ffe59c9260526c677bfc9881361b013c9396fb1d0622b7f
+
+Package: gubin
+Version: 2.0.1
+Architecture: aarch64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTuber-Credits: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: bash, proot-distro, coreutils
+Replaces: goduser (<= 2.0.1)
+Section: admin
+Priority: optional
+Description: GodUser Core Execution Binaries (gubin) for Termux
+ Core execution backend for GodUser (gu/gudo) multi-tier environment.
+Filename: pool/termux/gubin_2.0.1_aarch64.gupkg
+Size: 1196
+MD5sum: 7d5e3b5a11c7fe266faf227a26214119
+SHA1: fca58ee508c178f681a8fed39220c75dc8597d13
+SHA256: f91dc1bd380b589b23266fdfb13a70d619158990454e7e97d06ddd9741c1c9c3
+
