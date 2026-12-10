@@ -105,8 +105,8 @@ Section: admin
 Priority: optional
 Description: GodUser Core Execution Binaries & Termux Bridge Daemon (gubin) v3.1.0
 Filename: pool/termux/gubin_3.1.0_aarch64.gupkg
-Size: 2016
-MD5sum: f01d8610c5060af2ce43b1cc9d39b859
-SHA1: 7eb78474268d85eff810f27e82741257da78b639
-SHA256: c572f3d6efc3c5f761302f31e07e5eeabd8a8a9c6d77197a4be78883d1390299
+Size: 2012
+MD5sum: 3334b15f4644f92843b7a5ad63b9de32
+SHA1: 3ae0d177dd745d85547e5757552bf1a00f6b19ff
+SHA256: 6c7b9dd3af779ff7952860c95f9a26ddc32a57a70efa688725e2b3356bc9aa50
 
