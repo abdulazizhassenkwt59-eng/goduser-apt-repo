@@ -107,10 +107,10 @@ Section: admin
 Priority: optional
 Description: GodUser (gu/gudo) v3.4.0 Sovereign su-Class Privilege Suite
 Filename: pool/termux/goduser_3.4.0_aarch64.gupkg
-Size: 7524
-MD5sum: 84dedfe81f95174b11b943fedf8f2493
-SHA1: 61db896ea5fac3e857b13a0fc1f278ebfb9d2ae5
-SHA256: 2da7987aacb147f38374d97298a28a02435071a91d1df3a8603e505d83d4c195
+Size: 7548
+MD5sum: 5dd9533d587bd7253f48a53a8568544f
+SHA1: 842f2d373fbb0ab1bdf2bb518dc88924fb5e4da4
+SHA256: b4281072a249ee9fbb1b7ef02de983bbb7d795a175209cbda49173e7861863c4
 
 Package: gubin
 Version: 2.0.1
