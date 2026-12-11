@@ -78,10 +78,10 @@ Description: GodUser (gu/gudo) v3.2.0 Dev Mode & Android OS Freedom Suite
  Includes Navy Blue/Light Grey Dev Mode (gu-dev), expanded lifecycle hooks,
  direct Android OS bridge (gu-android), offline mode, and gupkg CLI.
 Filename: pool/linux/goduser_3.2.0_arm64.gupkg
-Size: 16752
-MD5sum: f4b91cc3a9bee9563ee796097d1aa4d8
-SHA1: 39c3bd201ef84adc39a0d153a39c832ee027bde4
-SHA256: 6f7d739537031f5aa921a254bba8b68a9b28f70da17358f72dfb6dd1ba768a17
+Size: 16964
+MD5sum: 54ec28d0bc0bdeed40f6e3c7a1a0dca1
+SHA1: 76c0dffb0d81f613e5e7a8dd42c775ff0e9de19c
+SHA256: c72d97171ce7ab4f2b3addc56e8a5050321dcb0df6b1800caad66d2bf1b5942a
 
 Package: gubin
 Version: 2.0.1
