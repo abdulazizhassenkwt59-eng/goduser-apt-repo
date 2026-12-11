@@ -83,6 +83,26 @@ MD5sum: 54ec28d0bc0bdeed40f6e3c7a1a0dca1
 SHA1: 76c0dffb0d81f613e5e7a8dd42c775ff0e9de19c
 SHA256: c72d97171ce7ab4f2b3addc56e8a5050321dcb0df6b1800caad66d2bf1b5942a
 
+Package: goduser
+Version: 3.3.0
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6, bash, gubin (>= 3.3.0)
+Recommends: primes | gcc, python3, curl
+Replaces: goduser (<< 3.3.0)
+Breaks: goduser (<< 3.3.0)
+Section: admin
+Priority: optional
+Description: GodUser (gu/gudo) v3.3.0 Windows CMD Dev Mode & RootFS Suite
+Filename: pool/linux/goduser_3.3.0_arm64.gupkg
+Size: 17512
+MD5sum: 840227035c5db52de02e452ee093643f
+SHA1: db266a5467f5cb0926021be3a1057ecd28e4e64e
+SHA256: 6d64f6857605a5e42d7ce29160129756d1d55fa94eff44492d07ba96697ef217
+
 Package: gubin
 Version: 2.0.1
 Architecture: arm64
@@ -156,4 +176,22 @@ Size: 4824
 MD5sum: edf314a820effcbcff994bf2feecc060
 SHA1: e95a8a0a691096f36eaec9b30256dcc6e7cc73f1
 SHA256: 9a6dd0d6771f85b32e4216fc5dd3a8f00370bcfb8577221c3b38ff5ffcf68a72
+
+Package: gubin
+Version: 3.3.0
+Architecture: arm64
+Maintainer: Blox <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Homepage: https://github.com/abdulazizhassenkwt59-eng/goduser-apt-repo
+X-Credits: Blox (https://github.com/abdulazizhassenkwt59-eng)
+X-YouTube-Channel: @Blox-Editz23 (https://www.youtube.com/@Blox-Editz23)
+Depends: libc6
+Replaces: goduser (<= 3.3.0), gubin (<< 3.3.0)
+Section: admin
+Priority: optional
+Description: GodUser Core ELF Binary Engine (gubin) v3.3.0
+Filename: pool/linux/gubin_3.3.0_arm64.gupkg
+Size: 4820
+MD5sum: 1a29a6fc4ea68e3dec02b2d0cb9491a3
+SHA1: b25b460308ffa7a8e3243b0b2c0f1f7bbb42f059
+SHA256: dd2f9ddf028069b077d78fbf62dd695fad5e42abb52a9466b5afbd24dfd2a5e6
 
